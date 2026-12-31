@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-label="RoastVortex">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fde68a"/>
+  <stop offset="0.48" stop-color="#f59e0b"/>
+  <stop offset="1" stop-color="#c2410c"/>
+</linearGradient>
+  </defs>
+  <g transform="translate(20 20) scale(0.8333333)">
+    <rect width="240" height="240" rx="54" fill="#0d0a08"/>
+    <rect x="7" y="7" width="226" height="226" rx="48" fill="none" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="2"/>
+    <g transform="rotate(-8 120 120)">
+  <ellipse cx="120" cy="120" rx="48" ry="73" fill="url(#g)"/>
+  <path d="M120 47 V66 H139 V84 H101 V102 H139 V120 H101 V138 H139 V156 H101 V174 H120 V193" fill="none" stroke="#2a1608" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  </g>
+  <text x="244" y="152" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="102" font-weight="800" letter-spacing="-3" fill="#fafaf9">Roast<tspan fill="url(#g)">Vortex</tspan></text>
+</svg>

@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./branding/roastvortex-lockup-on-dark.svg">
+    <img src="./branding/roastvortex-lockup-on-light.svg" alt="RoastVortex" width="420">
+  </picture>
+</p>
+
 # RoastVortex One — ESP32-S3 24 V Coffee Roaster Controller PCB (KiCad 10, Open Hardware)
 
 [![License: CERN-OHL-S-2.0](https://img.shields.io/badge/license-CERN--OHL--S--2.0-blue.svg)](./LICENSE)
