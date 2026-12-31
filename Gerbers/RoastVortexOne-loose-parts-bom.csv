@@ -1,0 +1,12 @@
+Quantity,Manufacture Part Number,Manufacturer,Description,LCSC Part Number,Package
+5,ESP32-S3-WROOM-1-N16R8,Espressif Systems,U1 MCU Module (16MB Flash / 8MB Octal PSRAM) for Economic PCBA,C2913202,"SMD,18x25.5mm"
+2,GSPK504522BOX-4R3W-L200-2.0T,INGHAi,50x45x22mm 4-Ohm 3W Enclosed Cavity Speaker with 200mm PH2.0 2P Plug for LS1 (Alt 40x22mm: C55497071),C22447098,"Box,50x45x22mm"
+5,XHP-2,JST,Mating 2-Pin JST-XH 2.50mm Female Housing for J10 (SSR Heater),C144401,"Plugin,P=2.5mm"
+5,XHP-3,JST,Mating 3-Pin JST-XH 2.50mm Female Housing for J14 (SK6812 RGBW),C144402,"Plugin,P=2.5mm"
+5,A2501H-4P,CJT,Mating 4-Pin JST-XH 2.50mm Female Housing for J16 (BLDC ESC),C339273,"Plugin,P=2.5mm"
+5,XHP-6,JST,Mating 6-Pin JST-XH 2.50mm Female Housing for J15 (Touch I2C),C144405,"Plugin,P=2.5mm"
+5,XHP-8,JST,Mating 8-Pin JST-XH 2.50mm Female Housing for J13 (SPI Display),C144407,"Plugin,P=2.5mm"
+100,SXH-001T-P0.6,JST,JST-XH Female Crimp Terminal Contacts (AWG 22-26),C140573,Crimp
+5,PHR-2,JST,Mating 2-Pin JST-PH 2.00mm Female Housing for J17 (CAN Bus) & LS1 Spare,C157955,"Plugin,P=2.0mm"
+5,PHR-4,JST,Mating 4-Pin JST-PH 2.00mm Female Housing for J12 (I2C Aux),C111514,"Plugin,P=2.0mm"
+50,SPH-002T-P0.5S,JST,JST-PH Female Crimp Terminal Contacts (AWG 24-28),C111515,Crimp

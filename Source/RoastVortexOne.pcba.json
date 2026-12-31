@@ -1,0 +1,143 @@
+{
+  "excluded_ref_prefixes": ["FID", "TP", "H", "JP", "Table_", "G***", "REF**"],
+  "jlcpcb_rotation_offsets": {
+    "SOT-23-5": 180.0,
+    "SOT-23-6": 180.0,
+    "SOT-223-3_TabPin2": 180.0,
+    "SOIC-8_3.9x4.9mm_P1.27mm": 270.0,
+    "SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm": 270.0,
+    "TSSOP-16_4.4x5mm_P0.65mm": 270.0,
+    "TO-252-2": 270.0,
+    "ESP32-S3-WROOM-1": 0.0
+  },
+  "jlcpcb_overrides": {
+    "U1": { "mid_x": 194.2, "mid_y": -42.1267, "rotation": 0.0 },
+    "U2": { "mid_x": 190.4008, "mid_y": -56.6792, "rotation": 270.0 },
+    "U3": { "mid_x": 165.8, "mid_y": -64.15, "rotation": 180.0 },
+    "U4": { "mid_x": 206.7, "mid_y": -29.0, "rotation": 180.0 },
+    "U5": { "mid_x": 196.4053, "mid_y": -55.2, "rotation": 270.0 },
+    "U6": { "mid_x": 174.8053, "mid_y": -43.8, "rotation": 270.0 },
+    "U7": { "mid_x": 168.5, "mid_y": -41.2, "rotation": 270.0 },
+    "U8": { "mid_x": 157.8322, "mid_y": -73.9497, "rotation": 180.0 },
+    "U9": { "mid_x": 177.5322, "mid_y": -65.9997, "rotation": 180.0 },
+    "U10": { "mid_x": 180.5322, "mid_y": -39.1997, "rotation": 180.0 },
+    "Q1": { "mid_x": 204.4998, "mid_y": -70.5939, "rotation": 90.0 },
+    "L1": { "mid_x": 201.5, "mid_y": -57.65, "rotation": 0.0 },
+    "F1": { "mid_x": 189.9, "mid_y": -71.85, "rotation": 90.0 },
+    "F2": { "mid_x": 198.65, "mid_y": -71.85, "rotation": 270.0 },
+    "D1": { "mid_x": 209.2, "mid_y": -82.8, "rotation": 0.0 },
+    "D2": { "mid_x": 168.5, "mid_y": -36.1, "rotation": 0.0 },
+    "D3": { "mid_x": 201.5, "mid_y": -61.9, "rotation": 0.0 },
+    "D4": { "mid_x": 194.25, "mid_y": -71.8505, "rotation": 90.0 },
+    "D6": { "mid_x": 189.6, "mid_y": -62.1013, "rotation": 0.0 },
+    "D7": { "mid_x": 185.6, "mid_y": -68.2513, "rotation": 0.0 },
+    "D8": { "mid_x": 159.0008, "mid_y": -78.8001, "rotation": 0.0 },
+    "D9": { "mid_x": 177.5, "mid_y": -69.1513, "rotation": 0.0 },
+    "D10": { "mid_x": 164.0003, "mid_y": -57.9992, "rotation": 90.0 },
+    "D11": { "mid_x": 164.0003, "mid_y": -70.2992, "rotation": 90.0 },
+    "SW1": { "mid_x": 177.2, "mid_y": -56.5, "rotation": 90.0 },
+    "SW2": { "mid_x": 183.4, "mid_y": -56.5, "rotation": 90.0 },
+    "J1": { "mid_x": 166.5003, "mid_y": -29.98, "rotation": 180.0 },
+    "J3": { "mid_x": 159.2, "mid_y": -60.4001, "rotation": 270.0 },
+    "J4": { "mid_x": 159.2, "mid_y": -67.4001, "rotation": 270.0 },
+    "J11": { "mid_x": 194.42, "mid_y": -81.3492, "rotation": 0.0 },
+    "J10": { "mid_x": 165.45, "mid_y": -77.2, "rotation": 180.0 },
+    "J14": { "mid_x": 177.6997, "mid_y": -34.0, "rotation": 0.0 },
+    "J16": { "mid_x": 176.7503, "mid_y": -77.2, "rotation": 180.0 },
+    "J15": { "mid_x": 211.0002, "mid_y": -41.5501, "rotation": 270.0 },
+    "J13": { "mid_x": 211.0007, "mid_y": -67.7499, "rotation": 270.0 },
+    "LS1": { "mid_x": 160.0, "mid_y": -37.45, "rotation": 90.0 },
+    "J12": { "mid_x": 160.0, "mid_y": -46.9003, "rotation": 270.0 },
+    "J17": { "mid_x": 216.0495, "mid_y": -52.8, "rotation": 180.0 }
+  },
+  "loose_parts_bom": [
+    {
+      "quantity": 5,
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "manufacturer": "Espressif Systems",
+      "description": "U1 MCU Module (16MB Flash / 8MB Octal PSRAM) for Economic PCBA",
+      "lcsc": "C2913202",
+      "package": "SMD,18x25.5mm"
+    },
+    {
+      "quantity": 2,
+      "mpn": "GSPK504522BOX-4R3W-L200-2.0T",
+      "manufacturer": "INGHAi",
+      "description": "50x45x22mm 4-Ohm 3W Enclosed Cavity Speaker with 200mm PH2.0 2P Plug for LS1 (Alt 40x22mm: C55497071)",
+      "lcsc": "C22447098",
+      "package": "Box,50x45x22mm"
+    },
+    {
+      "quantity": 5,
+      "mpn": "XHP-2",
+      "manufacturer": "JST",
+      "description": "Mating 2-Pin JST-XH 2.50mm Female Housing for J10 (SSR Heater)",
+      "lcsc": "C144401",
+      "package": "Plugin,P=2.5mm"
+    },
+    {
+      "quantity": 5,
+      "mpn": "XHP-3",
+      "manufacturer": "JST",
+      "description": "Mating 3-Pin JST-XH 2.50mm Female Housing for J14 (SK6812 RGBW)",
+      "lcsc": "C144402",
+      "package": "Plugin,P=2.5mm"
+    },
+    {
+      "quantity": 5,
+      "mpn": "A2501H-4P",
+      "manufacturer": "CJT",
+      "description": "Mating 4-Pin JST-XH 2.50mm Female Housing for J16 (BLDC ESC)",
+      "lcsc": "C339273",
+      "package": "Plugin,P=2.5mm"
+    },
+    {
+      "quantity": 5,
+      "mpn": "XHP-6",
+      "manufacturer": "JST",
+      "description": "Mating 6-Pin JST-XH 2.50mm Female Housing for J15 (Touch I2C)",
+      "lcsc": "C144405",
+      "package": "Plugin,P=2.5mm"
+    },
+    {
+      "quantity": 5,
+      "mpn": "XHP-8",
+      "manufacturer": "JST",
+      "description": "Mating 8-Pin JST-XH 2.50mm Female Housing for J13 (SPI Display)",
+      "lcsc": "C144407",
+      "package": "Plugin,P=2.5mm"
+    },
+    {
+      "quantity": 100,
+      "mpn": "SXH-001T-P0.6",
+      "manufacturer": "JST",
+      "description": "JST-XH Female Crimp Terminal Contacts (AWG 22-26)",
+      "lcsc": "C140573",
+      "package": "Crimp"
+    },
+    {
+      "quantity": 5,
+      "mpn": "PHR-2",
+      "manufacturer": "JST",
+      "description": "Mating 2-Pin JST-PH 2.00mm Female Housing for J17 (CAN Bus) & LS1 Spare",
+      "lcsc": "C157955",
+      "package": "Plugin,P=2.0mm"
+    },
+    {
+      "quantity": 5,
+      "mpn": "PHR-4",
+      "manufacturer": "JST",
+      "description": "Mating 4-Pin JST-PH 2.00mm Female Housing for J12 (I2C Aux)",
+      "lcsc": "C111514",
+      "package": "Plugin,P=2.0mm"
+    },
+    {
+      "quantity": 50,
+      "mpn": "SPH-002T-P0.5S",
+      "manufacturer": "JST",
+      "description": "JST-PH Female Crimp Terminal Contacts (AWG 24-28)",
+      "lcsc": "C111515",
+      "package": "Crimp"
+    }
+  ]
+}

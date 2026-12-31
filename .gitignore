@@ -1,0 +1,16 @@
+# Local editor / OS junk
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+.zed/
+
+# KiCad local / generated files
+*.lck
+*-backups/
+.history/
+fp-info-cache
+
+# Generated Gerber working directory (the zip is kept)
+Gerbers/gerbers/
